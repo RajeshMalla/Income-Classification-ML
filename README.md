@@ -1,5 +1,7 @@
 # Income Classification Using Machine Learning
 
+https://github.com/RajeshMalla/Income-Classification-ML
+
 ## 1. Problem Statement
 
 The objective of this project is to predict whether an individual's annual income exceeds $50,000 based on demographic and employment-related information.
